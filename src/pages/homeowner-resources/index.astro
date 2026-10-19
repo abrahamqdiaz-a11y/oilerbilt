@@ -14,34 +14,8 @@ const guideUrl = (slug: string) => `/homeowner-resources/${slug}/`;
 const minutes = (body?: string) => `${readingMinutes(body)} min read`;
 
 const lead = guides.find((guide) => guide.data.featured) ?? guides[0];
-// Two headline topics that are still being written. Until they publish, each
-// points at the service page that already answers part of the question.
-const featuredPlanned = [
-  {
-    category: "Remodeling cost guide",
-    title: "How Much Does a Bathroom Remodel Cost in Houston?",
-    description:
-      "Understand the materials, layout decisions and hidden conditions that shape what a bathroom remodel costs.",
-    cta: "See what affects bathroom cost",
-    href: "/bathroom-remodeling-houston/",
-    image: {
-      base: "bathroom-demolition-houston-01",
-      alt: "Houston bathroom during demolition with shower walls opened to framing",
-    },
-  },
-  {
-    category: "Home maintenance guide",
-    title: "Signs Your Home Needs Attention Before Small Problems Become Expensive Repairs",
-    description:
-      "Stains, cracks, soft spots and smells worth a closer look, and what each one usually points to.",
-    cta: "See ceiling and water-stain repair",
-    href: "/ceiling-repair-houston/",
-    image: {
-      base: "drywall-ceiling-damage-houston-03",
-      alt: "Ceiling opened to expose framing and insulation before repair",
-    },
-  },
-];
+// The two most recent guides after the lead fill the rest of the featured row.
+const featuredMore = guides.filter((guide) => guide !== lead).slice(0, 2);
 
 const sections = resourceCategories.map((category) => ({
   ...category,
@@ -144,16 +118,14 @@ const schema = {
             meta={minutes(lead.body)}
           />
         )}
-        {featuredPlanned.map((item) => (
+        {featuredMore.map((guide) => (
           <ResourceCard
-            planned
-            href={item.href}
-            title={item.title}
-            description={item.description}
-            category={item.category}
-            image={item.image}
-            cta={item.cta}
-            meta="Full guide coming soon"
+            href={guideUrl(guide.data.slug)}
+            title={guide.data.title}
+            description={guide.data.description}
+            category={`${categoryById[guide.data.category].label} guide`}
+            image={guide.data.image}
+            meta={minutes(guide.body)}
           />
         ))}
       </div>

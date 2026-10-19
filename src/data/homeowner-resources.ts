@@ -39,12 +39,6 @@ export const resourceCategories: ResourceCategory[] = [
     ],
     planned: [
       {
-        title: "How Much Does a Bathroom Remodel Cost in Houston?",
-        description:
-          "The decisions that move the price: plumbing locations, shower size, tile and the condition behind the walls.",
-        link: { label: "See bathroom cost factors", href: "/bathroom-remodeling-houston/" },
-      },
-      {
         title: "Shower Replacement: What to Expect",
         description:
           "Demolition, waterproofing and tile preparation, and why the parts you never see decide how long a shower lasts.",
@@ -111,12 +105,6 @@ export const resourceCategories: ResourceCategory[] = [
       { label: "Interior & exterior painting", href: "/interior-exterior-painting-houston/" },
     ],
     planned: [
-      {
-        title: "Signs Your Home Needs Attention Before Small Problems Become Expensive Repairs",
-        description:
-          "Stains, cracks, soft spots and smells that are worth a closer look, and what each one usually points to.",
-        link: { label: "Ceiling repair", href: "/ceiling-repair-houston/" },
-      },
       {
         title: "Preventing Water Damage Inside the House",
         description:
