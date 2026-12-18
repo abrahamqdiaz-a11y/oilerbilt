@@ -22,7 +22,7 @@ OilerBilt repairs ceilings across Houston and Harris County. That covers water-s
 
 A brown ring means water arrived, spread across the board and dried at the edges. Drywall that has absorbed water loses strength, and the paper face can separate from the gypsum core even when the surface still looks flat. Insulation above the ceiling holds moisture longer than the board does.
 
-The water source has to be stopped first, by a roofer, plumber or HVAC contractor as appropriate. Then the affected area can be opened, wet material removed and the cavity given time to dry before new board goes up. Stain-blocking primer has a place in the finish, but it is not a substitute for removing material that is still damp.
+The water source has to be stopped first, by a roofer, plumber or HVAC contractor as appropriate. Then the affected area can be opened, wet material removed and the cavity given time to dry before new board goes up. Stain-blocking primer has a place in the finish, but it is not a substitute for removing material that is still damp. If water is coming through the ceiling right now, start with our guide on [what to do when water leaks through a ceiling](/homeowner-resources/water-leaking-through-ceiling-houston/).
 
 ### Sagging and separated ceilings
 

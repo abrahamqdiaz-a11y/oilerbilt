@@ -29,6 +29,9 @@ locality, region and country only.
 ## Homeowner Resources
 
 - [ ] Client review of `/homeowner-resources/water-under-bathroom-tile-houston/` before promotion.
+- [ ] Client review of `/homeowner-resources/water-leaking-through-ceiling-houston/` before promotion.
+      It targets the "what do I do right now" leak query; `/ceiling-repair-houston/` keeps the
+      "ceiling repair" commercial query. Keep future ceiling guides off both intents.
 - [ ] Write the planned guides listed in `src/data/homeowner-resources.ts`. When one is
       published in `src/content/resources/`, remove it from that category's `planned` list
       (and from `featuredPlanned` in `src/pages/homeowner-resources/index.astro`).
