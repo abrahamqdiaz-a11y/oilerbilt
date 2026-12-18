@@ -66,6 +66,28 @@ Wet drywall, wet insulation and damp framing do not dry quickly in a closed ceil
 
 Before any repair, the wet section is usually opened, soaked insulation and board are removed and the cavity is given time to dry. A moisture meter confirms that the framing is dry rather than leaving it to guesswork. Running the AC and fans helps; painting over the stain does not.
 
+## What the repair looks like once the leak is fixed
+
+On an OilerBilt job, the order is the same whether the damaged area is the size of a dinner plate or half the room. The wet section is cut back to solid, dry board, and the cut is squared so the new piece has framing or backing to fasten to. Soaked insulation comes out. Once the cavity reads dry, new drywall goes up, and the seams are taped and coated in several thin passes, with drying time between each.
+
+<figure class="guide-figure">
+  <picture>
+    <source type="image/webp" srcset="/images/drywall-ceiling-patch-houston-01-640.webp 640w, /images/drywall-ceiling-patch-houston-01-1200.webp 1200w" sizes="(max-width: 700px) 100vw, 420px" />
+    <img src="/images/drywall-ceiling-patch-houston-01-1200.jpg" srcset="/images/drywall-ceiling-patch-houston-01-640.jpg 640w, /images/drywall-ceiling-patch-houston-01-1200.jpg 1200w" sizes="(max-width: 700px) 100vw, 420px" alt="Large ceiling drywall patch taped and coated during repair" width="1200" height="1542" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>New ceiling board taped and coated on a Houston job. Each coat dries before the next one, which is why a ceiling repair runs across more than one visit.</figcaption>
+</figure>
+
+Texture and paint come last. Raking light from windows and fixtures shows every edge on a ceiling, so the new texture is feathered out past the patch, and the ceiling is often repainted wall to wall rather than touched up.
+
+<figure class="guide-figure">
+  <picture>
+    <source type="image/webp" srcset="/images/drywall-texture-repair-houston-02-640.webp 640w, /images/drywall-texture-repair-houston-02-1200.webp 1200w" sizes="(max-width: 700px) 100vw, 420px" />
+    <img src="/images/drywall-texture-repair-houston-02-1200.jpg" srcset="/images/drywall-texture-repair-houston-02-640.jpg 640w, /images/drywall-texture-repair-houston-02-1200.jpg 1200w" sizes="(max-width: 700px) 100vw, 420px" alt="Ceiling texture blended above an interior doorway after repair" width="1200" height="1562" loading="lazy" decoding="async" />
+  </picture>
+  <figcaption>Ceiling texture blended above a doorway so the repair reads as part of the original surface.</figcaption>
+</figure>
+
 ## Signs the ceiling needs more than paint
 
 Stain-blocking primer and paint can cover a small, dry, solid stain from a leak that has been fixed. Plan on a repair instead when you see:
@@ -78,6 +100,28 @@ Stain-blocking primer and paint can cover a small, dry, solid stain from a leak 
 - A stain that came back after it was painted before
 
 Our [ceiling repair](/ceiling-repair-houston/) page explains what the repair involves, including sagging board, cracked seams, texture matching and older plaster ceilings.
+
+## Common questions after a ceiling leak
+
+### Can I just paint over a water stain?
+
+Only if the leak is fixed, the stain is completely dry and the drywall is still firm. Use a stain-blocking primer first, because ordinary ceiling paint lets the brown mark bleed back through. If the board is soft, bowed or peeling, paint will not hold, and the damaged section should be replaced.
+
+### How long does a wet ceiling take to dry?
+
+It depends on how much water came through, whether the insulation above is soaked and how much air reaches the cavity. A small, shallow wet spot can dry quickly once the source stops. A soaked section with wet insulation above it may not dry in any reasonable time until that insulation is removed. Go by moisture readings, not by the calendar or by how the surface looks.
+
+### Is mold a concern after a ceiling leak?
+
+It can be when materials stay damp, and Houston's humidity slows drying. A musty smell, spotting on the ceiling or a stain that keeps spreading are reasons to open the area rather than cover it. If you see widespread growth or anyone in the home has health concerns, talk with a mold assessment professional before any repair starts.
+
+### Will homeowners insurance pay for the ceiling?
+
+That depends on your policy and on what caused the leak. Policies often treat a sudden event differently from damage that built up slowly, but only your insurer can tell you how your claim will be handled. Call them early, and keep the photos you took before cleanup.
+
+### Should I wait for the next rain to see if the roof repair worked?
+
+If the leak only appeared during storms, waiting through at least one good rain before closing the ceiling is reasonable, because it shows whether the roof repair held. Keep a bucket nearby and check the stain and the attic, if you can safely reach it, after the next heavy rain.
 
 ## What to tell a contractor
 
