@@ -18,7 +18,7 @@ export const GET: APIRoute = async () => {
 > Residential and commercial remodeling contractor serving all of
 > Houston, Texas and the surrounding area. Confirmed services are kitchen and bathroom
 > remodeling, drywall installation and repair, custom fireplace walls, interior
-> and exterior painting, stone walkways and hardscaping, and general contracting
+> and exterior painting, wood fences, stone walkways and hardscaping, and general contracting
 > for commercial spaces.
 
 OilerBilt is a service-area business. It meets customers at the project and

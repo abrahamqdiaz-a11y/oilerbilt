@@ -155,28 +155,23 @@ const schema = {
           </div>
         </div>
       </section>
-      <section class="dark-band">
-        <div class="wrap">
-          <div class="section-head">
-            <div>
-              <p class="eyebrow">Project photos</p>
-              <h2>Real OilerBilt work.</h2>
+      {entry.data.images?.length ? (
+        <section class="dark-band">
+          <div class="wrap">
+            <div class="section-head">
+              <div>
+                <p class="eyebrow">Project photos</p>
+                <h2>Real OilerBilt work.</h2>
+              </div>
+              <p>
+                Project photos show what happens behind the finish, where
+                important repair decisions are made.
+              </p>
             </div>
-            <p>
-              {entry.data.images?.length
-                ? "Work-in-progress photos show what happens behind the finish, where important repair decisions are made."
-                : "[TK — Add approved original project images with honest captions and confirmed location context.]"}
-            </p>
-          </div>
-          {entry.data.images?.length ? (
             <ProjectGallery images={entry.data.images} />
-          ) : (
-            <div class="photo-placeholder">
-              Photography awaiting client-provided originals
-            </div>
-          )}
-        </div>
-      </section>
+          </div>
+        </section>
+      ) : null}
       <section>
         <div class="wrap">
           <p class="eyebrow">Estimate variables</p>
@@ -281,9 +276,7 @@ const schema = {
         <p>
           A final walkthrough checks the agreed scope at normal viewing distance
           and under the room’s typical light. Touchups and incomplete items go
-          on a punch list with a clear path to completion. Warranty language is
-          not published on this site because it has not yet been confirmed by
-          the client. Ask about the warranty that applies to the specific work
+          on a punch list with a clear path to completion. Ask about the warranty that applies to the specific work
           and materials in your estimate; manufacturer coverage and contractor
           workmanship coverage are not automatically the same thing.
         </p>
