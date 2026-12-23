@@ -1,9 +1,9 @@
 ---
 title: Custom Fireplace Walls Houston
-seoTitle: Custom Fireplace Walls Houston - Built-Ins | OilerBilt
+seoTitle: Custom Fireplace & TV Walls Houston TX | OilerBilt
 slug: custom-fireplace-walls-houston
-description: Custom fireplace and accent walls for Houston living rooms, with built-ins, surface finishes, trim and coordinated painting.
-seoDescription: Create a custom fireplace wall in Houston with built-ins, finish upgrades and a layout designed for your room. Request an OilerBilt estimate today.
+description: Custom fireplace walls, TV media walls and accent walls for Houston living rooms, with built-ins, surface finishes, trim and coordinated painting.
+seoDescription: Create a custom fireplace wall, TV media wall or accent wall in Houston with built-ins designed for your room. Request an OilerBilt estimate today.
 eyebrow: Custom focal walls
 included: ["Fireplace feature-wall planning", "Accent wall framing and surface preparation", "Built-in shelving and display niches", "Tile, stone-look and panel finishes", "Mantel and trim installation", "Drywall and texture integration", "Coordinated painting", "Residential and commercial feature walls"]
 cost: ["Wall width, height and ceiling conditions", "Existing fireplace and utility locations", "Finish material and pattern", "Built-in storage or display details", "Electrical or media coordination", "Demolition and wall preparation"]
@@ -27,6 +27,10 @@ The existing fireplace sets the rules. Clearances, vents, controls and manufactu
 We start with wall width, ceiling height, traffic through the room and what the wall has to hold. Built-ins may need to hide equipment without trapping heat. Shelves need useful depth. A mantel should relate to the firebox and the room rather than land at an arbitrary line.
 
 Houston houses often have large open living spaces, angled corners or older brick surrounds that dominate the room. Some projects call for selective removal and a cleaner surface. Others work better by keeping sound material and building a balanced composition around it. The site review determines which path avoids unnecessary demolition.
+
+## TV and media walls
+
+A media wall can be built with or without a fireplace. The television size, viewing height, outlets and cable routes should be set before framing, because they decide where the recess and shelves go. If the television sits above a fireplace, heat and clearance come first, and the unit’s manual has the final say on spacing.
 
 ## Finish choices in Gulf Coast conditions
 

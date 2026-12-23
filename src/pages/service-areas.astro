@@ -7,7 +7,7 @@ const areas = await getCollection("locations");
 
 <BaseLayout
   title="Houston Area Remodeling Services & Repairs | OilerBilt"
-  description="Find OilerBilt remodeling services across Houston, Alief, Mission Bend, Sugar Land, Katy and Missouri City. Check your local service area today."
+  description="OilerBilt remodels and repairs homes and businesses across all of Houston, plus Katy, Sugar Land and Missouri City. Check your local service area today."
   breadcrumbLabel="Service Areas"
 >
   <div class="page-hero">
@@ -16,7 +16,7 @@ const areas = await getCollection("locations");
         <a href="/">Home</a> / Service areas
       </nav>
       <p class="eyebrow">Where we work</p>
-      <h1>Houston and southwest Harris County.</h1>
+      <h1>We work across all of Houston.</h1>
       <p>
         OilerBilt is a service-area contractor. We come to the project; there is
         no public showroom or customer-facing street address.
@@ -26,6 +26,11 @@ const areas = await getCollection("locations");
   <section>
     <div class="wrap">
       <h2>Choose your remodeling service area</h2>
+      <p>
+        These pages cover some of the communities we serve. If your Houston
+        neighborhood is not listed, we still work there.{" "}
+        <a href="/free-estimate/">Request a free estimate</a>.
+      </p>
       <div class="service-grid">
         {areas.map((area) => (
           <a class="service-card" href={`/service-areas/${area.data.slug}/`}>

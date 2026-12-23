@@ -173,7 +173,7 @@ export const resourceCategories: ResourceCategory[] = [
       {
         title: "Common Houston Home Problems by Decade Built",
         description:
-          "What tends to show up in 1970s, 1980s and 2000s houses across southwest Houston.",
+          "What tends to show up in 1970s, 1980s and 2000s houses across Houston.",
         link: { label: "Service areas", href: "/service-areas/" },
       },
     ],
