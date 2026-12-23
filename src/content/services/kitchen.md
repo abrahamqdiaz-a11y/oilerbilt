@@ -17,9 +17,9 @@ Most homeowners do not need a vague promise of a “dream kitchen.” They need 
 
 Some kitchens need a full removal. Others improve substantially by keeping the plumbing locations, replacing cabinets and surfaces, correcting damaged walls and updating paint and tile. Keeping a sound layout can reduce trade work and uncertainty. Moving everything can make sense when circulation is genuinely broken. The estimate should explain which changes are doing useful work.
 
-## Kitchens in southwest Houston housing stock
+## Kitchens in Houston housing stock
 
-Alief, Mission Bend and nearby communities include many ranch, split-level and two-story homes from the 1970s through the 1990s. Common kitchen issues include soffits that make rooms feel low, shallow pantry storage, worn builder cabinets, busy tile counters and closed-off breakfast areas. Not every soffit is empty, and not every wall can disappear. Investigation comes before a demolition promise.
+Houston neighborhoods include many ranch, split-level and two-story homes from the 1970s through the 1990s. Common kitchen issues include soffits that make rooms feel low, shallow pantry storage, worn builder cabinets, busy tile counters and closed-off breakfast areas. Not every soffit is empty, and not every wall can disappear. Investigation comes before a demolition promise.
 
 When cabinets come out, older leak damage or patched drywall may appear. Slab movement can also show up in uneven floors and cracked tile. These existing conditions affect installation and should be handled openly before new finishes cover them.
 

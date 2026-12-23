@@ -15,8 +15,8 @@ export const GET: APIRoute = async () => {
 
   const body = `# OilerBilt Home Remodeling
 
-> Residential and commercial remodeling contractor serving Houston and
-> southwest Harris County, Texas. Confirmed services are kitchen and bathroom
+> Residential and commercial remodeling contractor serving all of
+> Houston, Texas and the surrounding area. Confirmed services are kitchen and bathroom
 > remodeling, drywall installation and repair, custom fireplace walls, interior
 > and exterior painting, stone walkways and hardscaping, and general contracting
 > for commercial spaces.

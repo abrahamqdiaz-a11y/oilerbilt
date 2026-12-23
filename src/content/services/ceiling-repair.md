@@ -16,7 +16,7 @@ images: [{base: "drywall-ceiling-damage-houston-03", alt: "Ceiling opened to exp
 
 Ceilings fail differently than walls. Gravity works against the repair, side lighting from windows and fixtures exposes every imperfection, and the damage is almost always caused by something in the space above. A stain, a sag or a seam that keeps reopening is the visible end of a roof leak, a supply line, an air-conditioning drain pan, a second-floor bathroom or normal structural movement.
 
-OilerBilt repairs ceilings across Houston and Harris County. That covers water-stained and leak-damaged ceilings, sagging or separated board, cracks and failed tape joints, access holes left by other trades, texture matching, popcorn removal and paint-ready finishing. The first step is understanding what caused the failure, because a ceiling closed over an active leak fails a second time.
+OilerBilt repairs ceilings across all of Houston and the surrounding area. That covers water-stained and leak-damaged ceilings, sagging or separated board, cracks and failed tape joints, access holes left by other trades, texture matching, popcorn removal and paint-ready finishing. The first step is understanding what caused the failure, because a ceiling closed over an active leak fails a second time.
 
 ### Water-stained and leak-damaged ceilings
 

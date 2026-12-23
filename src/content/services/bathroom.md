@@ -30,9 +30,9 @@ Large-format tile, mosaics and patterned layouts each demand different preparati
 
 Removing an older shower can reveal damaged backing, plumbing repairs or framing that needs attention. We do not bury an unknown condition to protect an early estimate. The affected area is documented and the next step is discussed before work continues.
 
-## Southwest Houston homes
+## Older Houston-area homes
 
-Many bathrooms in Alief, Mission Bend, Sugar Land and Missouri City date to periods when cultured-marble surrounds, small-format floor tile and boxed fluorescent lighting were common. Updating them often involves more than swapping fixtures: wall repair, uneven substrates and old ventilation need to be considered at the same time.
+Many bathrooms across Houston date to periods when cultured-marble surrounds, small-format floor tile and boxed fluorescent lighting were common. Updating them often involves more than swapping fixtures: wall repair, uneven substrates and old ventilation need to be considered at the same time.
 
 ## Permits and trade work
 

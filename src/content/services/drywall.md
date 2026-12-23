@@ -16,7 +16,7 @@ images: [{base: "drywall-ceiling-damage-houston-03", alt: "Ceiling opened to exp
 
 A soft ceiling, a brown ring, a joint that keeps opening, or cracks that run from a door corner are not all the same repair. Houston homes see roof leaks, air-conditioning drain problems, burst pipes after freezes, storm-driven water and movement from slab settlement. Before closing the wall, the first job is understanding why it failed.
 
-OilerBilt handles drywall installation and repair across Houston and southwest Harris County. That includes small impact holes, ceiling patches, larger cutouts after plumbing access, water-damaged sections, texture work and complete board installation as part of a remodel. The goal is a sound repair that is ready for paint, not a quick smear over a problem that is still active.
+OilerBilt handles drywall installation and repair across all of Houston and the surrounding area. That includes small impact holes, ceiling patches, larger cutouts after plumbing access, water-damaged sections, texture work and complete board installation as part of a remodel. The goal is a sound repair that is ready for paint, not a quick smear over a problem that is still active.
 
 ### Water and storm damage
 
