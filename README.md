@@ -28,7 +28,7 @@ Supporting pages such as About, Contact, Gallery and Free Estimate live in `src/
 5. Replace the matching placeholder in `src/pages/gallery.astro` and relevant service Markdown content.
 6. Write literal alt text and only include a location when it is confirmed.
 
-Never present stock or generated remodeling photography as OilerBilt project work. `public/og.png` is a generated brand-only social card, not a portfolio image.
+Never present stock or generated remodeling photography as OilerBilt project work. `public/og.jpg` is a generated brand-only social card, not a portfolio image.
 
 ## Forms
 

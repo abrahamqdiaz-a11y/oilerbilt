@@ -1,0 +1,63 @@
+---
+// Google Analytics loads only when PUBLIC_GA_MEASUREMENT_ID is set in the build
+// environment. Lead source on the estimate form works without it.
+const id = import.meta.env.PUBLIC_GA_MEASUREMENT_ID;
+---
+
+{id && (
+  <>
+    <script is:inline async src={`https://www.googletagmanager.com/gtag/js?id=${id}`}></script>
+    <script is:inline define:vars={{ id }}>
+      window.dataLayer = window.dataLayer || [];
+      window.gtag = function () { window.dataLayer.push(arguments); };
+      window.gtag("js", new Date());
+      window.gtag("config", id);
+    </script>
+  </>
+)}
+<script>
+  const read = (key: string) => {
+    try { return sessionStorage.getItem(key); } catch { return null; }
+  };
+  const write = (key: string, value: string | null) => {
+    try {
+      if (value === null) sessionStorage.removeItem(key);
+      else sessionStorage.setItem(key, value);
+    } catch {
+      // Storage can be blocked; the form still works without a source.
+    }
+  };
+  const track = (event: string, params: Record<string, string>) =>
+    (window as any).gtag?.("event", event, params);
+
+  // Remember how this visit started so an estimate request can say so.
+  let source = read("leadSource");
+  if (!source) {
+    const query = new URLSearchParams(location.search);
+    let from = query.get("utm_source") ?? (query.has("gclid") ? "google-ads" : "");
+    if (!from && document.referrer) {
+      const host = new URL(document.referrer).hostname;
+      if (host !== location.hostname) from = host;
+    }
+    source = `${from || "direct"} (landed on ${location.pathname})`;
+    write("leadSource", source);
+  }
+
+  document.querySelectorAll<HTMLFormElement>("form[name=estimate]").forEach((form) => {
+    const field = form.querySelector<HTMLInputElement>("input[name=source]");
+    if (field) field.value = source!;
+    form.addEventListener("submit", () => write("leadSent", location.pathname));
+  });
+
+  document.addEventListener("click", (event) => {
+    const link = (event.target as Element).closest?.('a[href^="tel:"]');
+    if (link) track("phone_call_click", { page: location.pathname });
+  });
+
+  // Count a lead once, only after a real submission.
+  const sentFrom = read("leadSent");
+  if (location.pathname === "/thank-you/" && sentFrom) {
+    track("generate_lead", { page: sentFrom });
+    write("leadSent", null);
+  }
+</script>

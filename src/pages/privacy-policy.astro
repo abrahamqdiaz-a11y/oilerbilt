@@ -1,5 +1,6 @@
 ---
 import BaseLayout from "../layouts/BaseLayout.astro";
+const usesAnalytics = Boolean(import.meta.env.PUBLIC_GA_MEASUREMENT_ID);
 ---
 
 <BaseLayout
@@ -12,7 +13,7 @@ import BaseLayout from "../layouts/BaseLayout.astro";
       <nav class="breadcrumbs" aria-label="Breadcrumb">
         <a href="/">Home</a> / Privacy Policy
       </nav>
-      <p class="eyebrow">Effective September 9, 2026</p>
+      <p class="eyebrow">Effective December 23, 2026</p>
       <h1>Privacy Policy</h1>
       <p>How OilerBilt handles information submitted through this website.</p>
     </div>
@@ -27,9 +28,11 @@ import BaseLayout from "../layouts/BaseLayout.astro";
 
     <h2>Information we collect</h2>
     <p>
-      When you request an estimate, you may provide your name, phone number,
-      email address, requested service, project description and an optional
-      project photo. If you contact us directly, we also receive the information
+      When you request an estimate, you provide your name, phone number,
+      project ZIP code and requested service. You may also add an email
+      address, project description and photo. The form also records the page you
+      sent it from, the page where your visit started and the website or
+      campaign that referred you. If you contact us directly, we also receive the information
       you choose to include in that conversation.
     </p>
     <p>
@@ -59,9 +62,19 @@ import BaseLayout from "../layouts/BaseLayout.astro";
     </p>
 
     <h2>Cookies and analytics</h2>
+    {usesAnalytics && (
+      <p>
+        This site uses Google Analytics to understand how visitors find and use
+        it, including taps on phone links and completed estimate requests.
+        Google Analytics uses cookies. You can block them in your browser or
+        with Google’s opt-out browser add-on.
+      </p>
+    )}
     <p>
-      This site does not currently use advertising or behavioral analytics
-      cookies. Hosting infrastructure may use essential technologies and server
+      {!usesAnalytics &&
+        "This site does not currently use advertising or behavioral analytics cookies. "}
+      Your browser keeps the visit source described above in temporary storage
+      that clears when you close the tab. Hosting infrastructure may use essential technologies and server
       logs needed to deliver and protect the site. If our practices change, this
       policy will be updated.
     </p>

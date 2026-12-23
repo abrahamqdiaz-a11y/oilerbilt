@@ -1,5 +1,6 @@
 ---
 import { getCollection } from "astro:content";
+import Analytics from "../components/Analytics.astro";
 import "../styles/global.css";
 import "@fontsource-variable/inter";
 import "@fontsource/barlow-condensed/600.css";
@@ -23,7 +24,7 @@ const {
 const noindex = suppliedNoindex ?? Astro.url.pathname === "/thank-you/";
 const canonical = new URL(Astro.url.pathname, Astro.site ?? Astro.url.origin);
 const siteUrl = new URL("/", Astro.site ?? Astro.url.origin).href;
-const imageUrl = new URL("/og.png", siteUrl).href;
+const imageUrl = new URL("/og.jpg", siteUrl).href;
 const logoUrl = new URL("/oilerbilt-logo.png", siteUrl).href;
 const nav = [
   ["Services", "/#services"],
@@ -207,7 +208,7 @@ const jsonLd = {
     />
     <meta property="og:image:width" content="1734" />
     <meta property="og:image:height" content="907" />
-    <meta property="og:image:type" content="image/png" />
+    <meta property="og:image:type" content="image/jpeg" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
@@ -297,9 +298,11 @@ const jsonLd = {
         business; no public showroom.
       </div>
     </footer>
-    <a class="mobile-call" href={phoneHref}>
-      Call for a free estimate
-    </a>
+    <div class="mobile-call">
+      <a href={phoneHref}>Call now</a>
+      <a href="/free-estimate/">Free estimate</a>
+    </div>
+    <Analytics />
     <script>
       const header = document.querySelector(".site-header");
       const toggle = header?.querySelector<HTMLButtonElement>(".menu-toggle");

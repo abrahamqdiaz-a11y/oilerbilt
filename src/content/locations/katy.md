@@ -33,4 +33,4 @@ West-facing surfaces around Katy take strong sun, and all exteriors face humidit
 
 The City of Katy, City of Houston, Fort Bend County, Harris County and nearby areas have different boundaries and processes. An address marketed as Katy does not answer the permit question. We identify the project location and whether plumbing, electrical, structure or exterior drainage changes before making a statement about approvals.
 
-OilerBilt is a service-area business and meets customers at the project. No private home address or false showroom address is published.
+OilerBilt is a service-area business and meets customers at the project.

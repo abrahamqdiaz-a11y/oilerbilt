@@ -1,3 +1,30 @@
+---
+interface Props {
+  /** Service preselected for the page the form sits on. */
+  service?: string;
+  /** Heading shown inside the form card, used where the form sits in a hero. */
+  heading?: string;
+}
+const { service, heading } = Astro.props;
+const services = [
+  "Drywall / sheetrock repair",
+  "Ceiling repair",
+  "Popcorn ceiling removal",
+  "Kitchen remodeling",
+  "Bathroom remodeling",
+  "Shower remodel / tub conversion",
+  "Painting",
+  "Fireplace / TV wall",
+  "Fence or gate",
+  "Stone walkway / exterior upgrade",
+  "Commercial remodeling",
+  "Something else",
+];
+if (service && !services.includes(service)) {
+  throw new Error(`EstimateForm: unknown service "${service}"`);
+}
+---
+
 <form
   class="estimate-form"
   name="estimate"
@@ -8,51 +35,65 @@
   enctype="multipart/form-data"
 >
   <input type="hidden" name="form-name" value="estimate" />
+  <input type="hidden" name="page" value={Astro.url.pathname} />
+  <input type="hidden" name="source" value="" />
   <p class="form-honeypot" aria-hidden="true">
     <label>
       Do not fill this out if you are human:
       <input name="bot-field" type="text" tabindex="-1" autocomplete="off" />
     </label>
   </p>
+  {heading && <p class="form-heading">{heading}</p>}
   <label>
     Name
     <input required type="text" name="name" autocomplete="name" />
   </label>
-  <label>
-    Phone
-    <input required type="tel" name="phone" autocomplete="tel" />
-  </label>
-  <label>
-    Email
-    <input required type="email" name="email" autocomplete="email" />
-  </label>
+  <div class="form-row">
+    <label>
+      Phone
+      <input required type="tel" name="phone" autocomplete="tel" />
+    </label>
+    <label>
+      Project ZIP code
+      <input
+        required
+        type="text"
+        name="zip"
+        inputmode="numeric"
+        pattern="[0-9]{5}"
+        maxlength="5"
+        title="5-digit ZIP code"
+        autocomplete="postal-code"
+      />
+    </label>
+  </div>
   <label>
     Service
-    <select name="service">
-      <option>Drywall / sheetrock repair</option>
-      <option>Ceiling repair</option>
-      <option>Popcorn ceiling removal</option>
-      <option>Kitchen remodeling</option>
-      <option>Bathroom remodeling</option>
-      <option>Shower remodel / tub conversion</option>
-      <option>Painting</option>
-      <option>Custom fireplace wall</option>
-      <option>Fence or gate</option>
-      <option>Stone walkway / exterior upgrade</option>
-      <option>Commercial remodeling</option>
+    <select required name="service">
+      <option value="" selected={!service}>Choose a service</option>
+      {services.map((option) => (
+        <option selected={option === service}>{option}</option>
+      ))}
     </select>
   </label>
-  <label>
-    Project description
-    <textarea required name="description"></textarea>
-  </label>
-  <label>
-    Project photo
-    <input type="file" name="photo" accept="image/*" />
-  </label>
+  <details class="form-more">
+    <summary>Add details, a photo or email (optional)</summary>
+    <label>
+      What needs work?
+      <textarea name="description"></textarea>
+    </label>
+    <label>
+      Project photo
+      <input type="file" name="photo" accept="image/*" />
+    </label>
+    <label>
+      Email
+      <input type="email" name="email" autocomplete="email" />
+    </label>
+  </details>
+  <button class="button" type="submit">Get my free estimate</button>
   <p class="form-disclosure">
     By submitting this form, you agree that OilerBilt may contact you about your
     project as described in our <a href="/privacy-policy/">Privacy Policy</a>.
   </p>
-  <button class="button" type="submit">Request my estimate</button>
 </form>

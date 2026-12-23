@@ -6,17 +6,16 @@ const phone = "(469) 249-2563";
 const phoneHref = "tel:+14692492563";
 const featuredImages = [
   {
-    base: "drywall-ceiling-patch-houston-01",
-    alt: "Large ceiling drywall patch taped and coated during repair",
-    caption: "Ceiling drywall repair during the tape-and-finish stage.",
+    base: "drywall-texture-repair-houston-02",
+    alt: "Ceiling texture blended above an interior doorway after repair",
+    caption: "Ceiling texture after repair and blending above an interior doorway.",
     category: "Drywall",
   },
   {
-    base: "bathroom-demolition-houston-01",
-    alt: "Houston bathroom during demolition with shower walls opened to framing",
-    caption:
-      "Bathroom demolition exposing framing and plumbing before reconstruction.",
-    category: "Bathroom",
+    base: "wood-privacy-fence-completed-02",
+    alt: "Completed wood privacy fence with closely spaced vertical pickets",
+    caption: "Completed privacy fence with vertical wood pickets and a base board.",
+    category: "Exterior",
   },
   {
     base: "stone-walkway-houston-02",
@@ -89,7 +88,8 @@ const services = [
   description="Houston remodeling contractor for drywall, kitchens, bathrooms, painting and exterior upgrades across all of Houston. Request your free estimate today."
 >
   <section class="hero">
-    <div class="hero-inner wrap">
+    <div class="hero-inner hero-split wrap">
+      <div>
       <p class="eyebrow">Houston built. Homeowner focused.</p>
       <h1>Remodeling that works for Houston homes.</h1>
       <p class="hero-copy">
@@ -105,6 +105,8 @@ const services = [
           Call {phone}
         </a>
       </div>
+      </div>
+      <EstimateForm heading="Get a free estimate" />
     </div>
   </section>
   <div class="trust-strip wrap">
@@ -189,11 +191,11 @@ const services = [
       <div class="section-head">
         <div>
           <p class="eyebrow">Real OilerBilt work</p>
-          <h2>See what happens behind the finish.</h2>
+          <h2>See recent work.</h2>
         </div>
         <p>
-          These OilerBilt work-in-progress photos show the preparation and
-          repair stages that determine how the finished work holds up.
+          Photos from OilerBilt projects. The <a href="/gallery/">full gallery</a>
+          also shows the preparation behind the finished work.
         </p>
       </div>
       <ProjectGallery images={featuredImages} />
