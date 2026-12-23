@@ -26,12 +26,12 @@ const items = images.map((image) => ({
         <source
           type="image/webp"
           srcset={`/images/${image.base}-640.webp 640w, /images/${image.base}-1200.webp 1200w`}
-          sizes="(max-width: 700px) 100vw, 50vw"
+          sizes="(max-width: 560px) 100vw, (max-width: 850px) 50vw, 384px"
         />
         <source
           type="image/jpeg"
           srcset={`/images/${image.base}-640.jpg 640w, /images/${image.base}-1200.jpg 1200w`}
-          sizes="(max-width: 700px) 100vw, 50vw"
+          sizes="(max-width: 560px) 100vw, (max-width: 850px) 50vw, 384px"
         />
         <img
           src={image.src}

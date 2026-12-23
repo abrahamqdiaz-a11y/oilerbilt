@@ -60,6 +60,21 @@ const areaSchema = isService
 const schema = {
   "@graph": isService ? [serviceSchema, faqSchema] : [areaSchema],
 };
+// Estimate form option preselected on each service page.
+const formServices: Record<string, string> = {
+  "drywall-installation-repair-houston": "Drywall / sheetrock repair",
+  "ceiling-repair-houston": "Ceiling repair",
+  "popcorn-ceiling-removal-houston": "Popcorn ceiling removal",
+  "kitchen-remodeling-houston": "Kitchen remodeling",
+  "bathroom-remodeling-houston": "Bathroom remodeling",
+  "tub-to-shower-conversion-houston": "Shower remodel / tub conversion",
+  "interior-exterior-painting-houston": "Painting",
+  "custom-fireplace-walls-houston": "Fireplace / TV wall",
+  "fence-installation-houston": "Fence or gate",
+  "stone-walkways-hardscaping-houston": "Stone walkway / exterior upgrade",
+  "commercial-remodeling-houston": "Commercial remodeling",
+};
+const formService = isService ? formServices[entry.data.slug] : undefined;
 ---
 
 <BaseLayout
@@ -73,7 +88,8 @@ const schema = {
   {schema}
 >
   <div class="page-hero">
-    <div class="wrap">
+    <div class="wrap hero-split">
+      <div>
       <div class="breadcrumbs">
         <a href="/">Home</a> /{" "}
         <a href={isService ? "/#services" : "/service-areas/"}>
@@ -94,6 +110,13 @@ const schema = {
           Call (469) 249-2563
         </a>
       </div>
+      <ul class="hero-points">
+        <li>Free estimates</li>
+        <li>Homes and businesses</li>
+        <li>All of Houston</li>
+      </ul>
+      </div>
+      <EstimateForm service={formService} heading="Get a free estimate" />
     </div>
   </div>
   <article class="article wrap">
@@ -304,7 +327,7 @@ const schema = {
           about the location, project scope and a time to take a closer look.
         </p>
       </div>
-      <EstimateForm />
+      <EstimateForm service={formService} />
     </div>
   </section>
 </BaseLayout>
